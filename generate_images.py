@@ -186,7 +186,12 @@ async def main() -> None:
             exclude_langs=excluded_langs,
             ignore_forked_repos=ignore_forked_repos,
         )
-        languages, totals = await asyncio.gather(generate_languages(s), generate_overview(s))
+        # get_stats initializes empty caches before its first network request.
+        # Finish populating them before either renderer reads the repository list.
+        await s.get_stats()
+        languages, totals = await asyncio.gather(
+            generate_languages(s), generate_overview(s)
+        )
         generate_activity(totals, languages)
 
 
