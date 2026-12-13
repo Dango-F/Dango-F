@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {{ size }}" width="{{ width }}" height="{{ height }}">
+<title>GitHub activity and languages by file size</title>
+<style>
+  svg { --paper:#fcfbf7; --ink:#233432; --muted:#516862; --line:#dce3dc }
+  @media (prefers-color-scheme: dark) {
+    svg { --paper:#172120; --ink:#edf4ef; --muted:#b3c6bf; --line:#344644 }
+  }
+  text { fill:var(--muted); font:14px -apple-system, "Segoe UI", Arial, sans-serif }
+  .card { fill:var(--paper); stroke:var(--line) }
+  .title { font:21px Georgia, serif; fill:var(--ink) }
+  .number { fill:var(--ink); font-weight:600; text-anchor:end; font-variant-numeric:tabular-nums }
+  .percent { font-size:13px; text-anchor:end; font-variant-numeric:tabular-nums }
+</style>
+<rect class="card" x=".5" y=".5" width="399" height="225" rx="9"/>
+<text class="title" x="20" y="35">GitHub activity</text>
+<path d="M20 50H380" stroke="var(--line)"/>
+{{ rows }}
+<g transform="translate({{ offset }})">
+  <rect class="card" x=".5" y=".5" width="399" height="225" rx="9"/>
+  <text class="title" x="20" y="35">Languages</text>
+  <text class="percent" x="380" y="34">By file size</text>
+  <clipPath id="bar"><rect x="20" y="52" width="360" height="8" rx="4"/></clipPath>
+  <g clip-path="url(#bar)">
+    <rect x="20" y="52" width="360" height="8" fill="var(--line)"/>
+    {{ bar }}
+  </g>
+  {{ legend }}
+</g>
+</svg>

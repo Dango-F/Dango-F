@@ -6,6 +6,8 @@
 import asyncio
 import os
 import re
+from xml.sax.saxutils import escape
+
 import aiohttp
 from github_stats import Stats
 
@@ -26,7 +28,7 @@ def generate_output_folder() -> None:
 # 图表生成函数
 ################################################################################
 
-async def generate_overview(s: Stats) -> None:
+async def generate_overview(s: Stats) -> dict:
     """
     生成统计概览 SVG 图表
     :param s: 用户的 GitHub 统计数据
@@ -34,21 +36,26 @@ async def generate_overview(s: Stats) -> None:
     with open("templates/overview.svg", "r") as f:
         output = f.read()
 
-    output = re.sub("{{ name }}", await s.name, output)
-    output = re.sub("{{ stars }}", f"{await s.stargazers:,}", output)
-    output = re.sub("{{ forks }}", f"{await s.forks:,}", output)
-    output = re.sub("{{ contributions }}", f"{await s.total_contributions:,}", output)
-    changed = (await s.lines_changed)[0] + (await s.lines_changed)[1]
-    output = re.sub("{{ lines_changed }}", f"{changed:,}", output)
-    output = re.sub("{{ views }}", f"{await s.views:,}", output)
-    output = re.sub("{{ repos }}", f"{len(await s.repos):,}", output)
+    added, deleted = await s.lines_changed
+    totals = {
+        "stars": await s.stargazers,
+        "forks": await s.forks,
+        "contributions": await s.total_contributions,
+        "lines_changed": added + deleted,
+        "views": await s.views,
+        "repos": len(await s.repos),
+    }
+    output = output.replace("{{ name }}", escape(await s.name))
+    for key, value in totals.items():
+        output = output.replace("{{ " + key + " }}", f"{value:,}")
 
     generate_output_folder()
     with open("generated/overview.svg", "w") as f:
         f.write(output)
+    return totals
 
 
-async def generate_languages(s: Stats) -> None:
+async def generate_languages(s: Stats) -> list:
     """
     生成语言统计 SVG 图表
     :param s: 用户的 GitHub 统计数据
@@ -87,6 +94,59 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
     generate_output_folder()
     with open("generated/languages.svg", "w") as f:
         f.write(output)
+    return sorted_languages
+
+
+def generate_activity(totals: dict, languages: list) -> None:
+    """Render both layouts from the same data as the standalone cards."""
+    labels = {
+        "stars": "Stars",
+        "forks": "Forks",
+        "contributions": "All-time contributions",
+        "lines_changed": "Lines of code changed",
+        "views": "Repository views (14 days)",
+        "repos": "Repositories with contributions",
+    }
+    rows = []
+    for i, (key, label) in enumerate(labels.items()):
+        y = 76 + i * 26
+        rows.append(
+            f'<text x="20" y="{y}">{label}</text>'
+            f'<text class="number" x="380" y="{y}">{totals[key]:,}</text>'
+        )
+
+    bar, legend = [], []
+    start = 20
+    for i, (name, data) in enumerate(languages):
+        share = data.get("prop", 0)
+        color = data.get("color") or "#89958c"
+        width = 3.6 * share
+        bar.append(
+            f'<rect x="{start:.2f}" width="{width:.2f}" y="52" height="8" '
+            f'fill="{color}" stroke="var(--paper)"/>'
+        )
+        start += width
+        x, y = 20 + 192 * (i % 2), 89 + 29 * (i // 2)
+        fit = ' textLength="107" lengthAdjust="spacingAndGlyphs"' if len(name) > 15 else ""
+        legend.append(
+            f'<circle cx="{x + 4}" cy="{y - 5}" r="4" fill="{color}"/>'
+            f'<text x="{x + 14}" y="{y}"{fit}>{escape(name)}</text>'
+            f'<text class="percent" x="{x + 168}" y="{y}">{share:.2f}%</text>'
+        )
+
+    with open("templates/activity.svg", encoding="utf-8") as f:
+        template = f.read()
+    template = template.replace("{{ rows }}", "\n".join(rows))
+    template = template.replace("{{ bar }}", "\n    ".join(bar))
+    template = template.replace("{{ legend }}", "\n  ".join(legend))
+    for suffix, width, height, offset in [
+        ("", 816, 226, "416 0"),
+        ("-stacked", 400, 468, "0 242"),
+    ]:
+        svg = template.replace("{{ size }}", f"{width} {height}")
+        svg = svg.replace("{{ width }}", str(width)).replace("{{ height }}", str(height))
+        with open(f"generated/activity{suffix}.svg", "w", encoding="utf-8") as f:
+            f.write(svg.replace("{{ offset }}", offset))
 
 
 ################################################################################
@@ -126,7 +186,8 @@ async def main() -> None:
             exclude_langs=excluded_langs,
             ignore_forked_repos=ignore_forked_repos,
         )
-        await asyncio.gather(generate_languages(s), generate_overview(s))
+        languages, totals = await asyncio.gather(generate_languages(s), generate_overview(s))
+        generate_activity(totals, languages)
 
 
 if __name__ == "__main__":

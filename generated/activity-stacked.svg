@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 468" width="400" height="468">
+<title>GitHub activity and languages by file size</title>
+<style>
+  svg { --paper:#fcfbf7; --ink:#233432; --muted:#516862; --line:#dce3dc }
+  @media (prefers-color-scheme: dark) {
+    svg { --paper:#172120; --ink:#edf4ef; --muted:#b3c6bf; --line:#344644 }
+  }
+  text { fill:var(--muted); font:14px -apple-system, "Segoe UI", Arial, sans-serif }
+  .card { fill:var(--paper); stroke:var(--line) }
+  .title { font:21px Georgia, serif; fill:var(--ink) }
+  .number { fill:var(--ink); font-weight:600; text-anchor:end; font-variant-numeric:tabular-nums }
+  .percent { font-size:13px; text-anchor:end; font-variant-numeric:tabular-nums }
+</style>
+<rect class="card" x=".5" y=".5" width="399" height="225" rx="9"/>
+<text class="title" x="20" y="35">GitHub activity</text>
+<path d="M20 50H380" stroke="var(--line)"/>
+<text x="20" y="76">Stars</text><text class="number" x="380" y="76">42</text>
+<text x="20" y="102">Forks</text><text class="number" x="380" y="102">4</text>
+<text x="20" y="128">All-time contributions</text><text class="number" x="380" y="128">283</text>
+<text x="20" y="154">Lines of code changed</text><text class="number" x="380" y="154">420,430</text>
+<text x="20" y="180">Repository views (14 days)</text><text class="number" x="380" y="180">50</text>
+<text x="20" y="206">Repositories with contributions</text><text class="number" x="380" y="206">24</text>
+<g transform="translate(0 242)">
+  <rect class="card" x=".5" y=".5" width="399" height="225" rx="9"/>
+  <text class="title" x="20" y="35">Languages</text>
+  <text class="percent" x="380" y="34">By file size</text>
+  <clipPath id="bar"><rect x="20" y="52" width="360" height="8" rx="4"/></clipPath>
+  <g clip-path="url(#bar)">
+    <rect x="20" y="52" width="360" height="8" fill="var(--line)"/>
+    <rect x="20.00" width="63.97" y="52" height="8" fill="#DA5B0B" stroke="var(--paper)"/>
+    <rect x="83.97" width="55.57" y="52" height="8" fill="#41b883" stroke="var(--paper)"/>
+    <rect x="139.54" width="53.56" y="52" height="8" fill="#f1e05a" stroke="var(--paper)"/>
+    <rect x="193.11" width="38.51" y="52" height="8" fill="#3178c6" stroke="var(--paper)"/>
+    <rect x="231.61" width="37.03" y="52" height="8" fill="#3572A5" stroke="var(--paper)"/>
+    <rect x="268.64" width="36.29" y="52" height="8" fill="#b07219" stroke="var(--paper)"/>
+    <rect x="304.93" width="31.99" y="52" height="8" fill="#F05138" stroke="var(--paper)"/>
+    <rect x="336.92" width="10.53" y="52" height="8" fill="#663399" stroke="var(--paper)"/>
+    <rect x="347.44" width="8.52" y="52" height="8" fill="#c6538c" stroke="var(--paper)"/>
+    <rect x="355.97" width="8.10" y="52" height="8" fill="#1d365d" stroke="var(--paper)"/>
+  </g>
+  <circle cx="24" cy="84" r="4" fill="#DA5B0B"/><text x="34" y="89" textLength="107" lengthAdjust="spacingAndGlyphs">Jupyter Notebook</text><text class="percent" x="188" y="89">17.77%</text>
+  <circle cx="216" cy="84" r="4" fill="#41b883"/><text x="226" y="89">Vue</text><text class="percent" x="380" y="89">15.44%</text>
+  <circle cx="24" cy="113" r="4" fill="#f1e05a"/><text x="34" y="118">JavaScript</text><text class="percent" x="188" y="118">14.88%</text>
+  <circle cx="216" cy="113" r="4" fill="#3178c6"/><text x="226" y="118">TypeScript</text><text class="percent" x="380" y="118">10.70%</text>
+  <circle cx="24" cy="142" r="4" fill="#3572A5"/><text x="34" y="147">Python</text><text class="percent" x="188" y="147">10.29%</text>
+  <circle cx="216" cy="142" r="4" fill="#b07219"/><text x="226" y="147">Java</text><text class="percent" x="380" y="147">10.08%</text>
+  <circle cx="24" cy="171" r="4" fill="#F05138"/><text x="34" y="176">Swift</text><text class="percent" x="188" y="176">8.89%</text>
+  <circle cx="216" cy="171" r="4" fill="#663399"/><text x="226" y="176">CSS</text><text class="percent" x="380" y="176">2.92%</text>
+  <circle cx="24" cy="200" r="4" fill="#c6538c"/><text x="34" y="205">SCSS</text><text class="percent" x="188" y="205">2.37%</text>
+  <circle cx="216" cy="200" r="4" fill="#1d365d"/><text x="226" y="205">Less</text><text class="percent" x="380" y="205">2.25%</text>
+</g>
+</svg>
