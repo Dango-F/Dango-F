@@ -1,10 +1,13 @@
 <img src="./assets/research.svg?v=3" width="100%" alt="YukiDango · Embodied Intelligence · Physical Intelligence — a mechanical dog in a red scarf follows a bouncing ball" />
 
-<h3 align="justify">I’m YukiDango, a master’s student at the University of Chinese Academy of Sciences (UCAS). I study Computer Applied Technology in the School of Engineering Science, where I focus on embodied intelligence and physical intelligence.</h3>
+<picture>
+  <source media="(max-width: 959px)" srcset="./assets/intro-narrow.svg">
+  <img width="100%" src="./assets/intro.svg" alt="I’m YukiDango, a master’s student at the University of Chinese Academy of Sciences (UCAS). I study Computer Applied Technology in the School of Engineering Science, where I focus on embodied intelligence and physical intelligence.">
+</picture>
 
 <picture>
-  <source media="(max-width: 959px)" srcset="https://raw.githubusercontent.com/Dango-F/Dango-F/main/generated/activity-stacked.svg?v=3">
-  <img width="100%" src="https://raw.githubusercontent.com/Dango-F/Dango-F/main/generated/activity.svg?v=3" alt="GitHub activity and top ten languages by file size">
+  <source media="(max-width: 959px)" srcset="https://raw.githubusercontent.com/Dango-F/Dango-F/refs/heads/main/generated/activity-stacked.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/Dango-F/Dango-F/refs/heads/main/generated/activity.svg" alt="GitHub activity and top ten languages by file size">
 </picture>
 
 <picture>

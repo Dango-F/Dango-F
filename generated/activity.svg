@@ -2,12 +2,12 @@
 <title>GitHub activity and languages by file size</title>
 <style>
   svg { --paper:#fff; --line:#e0e7e5; --ink:#1e3632 }
-  text { font-family:"Avenir Next", -apple-system, "Segoe UI", Arial, sans-serif; font-size:14px; fill:#344942 }
+  text { font-family:"Times New Roman", Times, "Liberation Serif", serif; font-size:15px; font-weight:400; fill:#344942 }
   .card { fill:var(--paper); stroke:var(--line) }
-  .title { font-size:18px; font-weight:600; letter-spacing:-.3px; fill:var(--ink) }
+  .title { font-size:21px; font-weight:700; fill:var(--ink) }
   .icon { fill:none; stroke:#568278; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round }
-  .number { font:26px Georgia, "Times New Roman", serif; fill:var(--ink); letter-spacing:-.55px }
-  .label, .percent { fill:#5c6f6a; font-size:13px }
+  .number { font-size:26px; font-weight:700; fill:var(--ink); letter-spacing:-.55px }
+  .label, .percent { fill:#485e57; font-size:14px }
   .percent { text-anchor:end; font-variant-numeric:tabular-nums }
 </style>
 <defs>
