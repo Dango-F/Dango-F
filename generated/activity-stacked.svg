@@ -20,9 +20,9 @@
 <path d="M20 52H380M200 71V220" stroke="var(--line)"/>
 <text class="number" x="20" y="89">42</text><text class="label" x="20" y="109">Stars</text>
 <text class="number" x="220" y="89">4</text><text class="label" x="220" y="109">Forks</text>
-<text class="number" x="20" y="146">286</text><text class="label" x="20" y="166">All-time contributions</text>
+<text class="number" x="20" y="146">287</text><text class="label" x="20" y="166">All-time contributions</text>
 <text class="number" x="220" y="146">24</text><text class="label" x="220" y="166">Contributed repositories</text>
-<text class="number" x="20" y="203">420,736</text><text class="label" x="20" y="223">Lines of code changed</text>
+<text class="number" x="20" y="203">420,979</text><text class="label" x="20" y="223">Lines of code changed</text>
 <text class="number" x="220" y="203">50</text><text class="label" x="220" y="223">Views over 14 days</text>
 <g transform="translate(0 258)">
   <use href="#panel"/>
@@ -35,13 +35,13 @@
     <rect x="20.00" width="63.97" y="52" height="8" fill="#DA5B0B" stroke="var(--paper)"/>
     <rect x="83.97" width="55.57" y="52" height="8" fill="#41b883" stroke="var(--paper)"/>
     <rect x="139.54" width="53.56" y="52" height="8" fill="#f1e05a" stroke="var(--paper)"/>
-    <rect x="193.11" width="38.51" y="52" height="8" fill="#3178c6" stroke="var(--paper)"/>
+    <rect x="193.11" width="38.50" y="52" height="8" fill="#3178c6" stroke="var(--paper)"/>
     <rect x="231.61" width="37.03" y="52" height="8" fill="#3572A5" stroke="var(--paper)"/>
     <rect x="268.64" width="36.29" y="52" height="8" fill="#b07219" stroke="var(--paper)"/>
     <rect x="304.93" width="31.99" y="52" height="8" fill="#F05138" stroke="var(--paper)"/>
-    <rect x="336.92" width="10.53" y="52" height="8" fill="#663399" stroke="var(--paper)"/>
+    <rect x="336.91" width="10.53" y="52" height="8" fill="#663399" stroke="var(--paper)"/>
     <rect x="347.44" width="8.52" y="52" height="8" fill="#c6538c" stroke="var(--paper)"/>
-    <rect x="355.97" width="8.10" y="52" height="8" fill="#1d365d" stroke="var(--paper)"/>
+    <rect x="355.96" width="8.10" y="52" height="8" fill="#1d365d" stroke="var(--paper)"/>
   </g>
   <circle cx="24" cy="84" r="4" fill="#DA5B0B"/><text x="34" y="89" textLength="100" lengthAdjust="spacingAndGlyphs">Jupyter Notebook</text><text class="percent" x="188" y="89">17.77%</text>
   <circle cx="216" cy="84" r="4" fill="#41b883"/><text x="226" y="89">Vue</text><text class="percent" x="380" y="89">15.44%</text>
