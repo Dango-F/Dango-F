@@ -34,6 +34,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Add a white background behind the contribution animation
+        run: |
+          sed -i 's|<svg[^>]*>|&<rect x="-100%" y="-100%" width="300%" height="300%" fill="white"/>|' dist/*.svg
+
       # push the content of <build_dir> to a branch
       # the content will be available at https://raw.githubusercontent.com/<github_user>/<repository>/<target_branch>/<file> , or as github page
       - name: push github-contribution-grid-snake.svg to the output branch

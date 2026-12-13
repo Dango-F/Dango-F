@@ -99,20 +99,20 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 
 def generate_activity(totals: dict, languages: list) -> None:
     """Render both layouts from the same data as the standalone cards."""
-    labels = {
-        "stars": "Stars",
-        "forks": "Forks",
-        "contributions": "All-time contributions",
-        "lines_changed": "Lines of code changed",
-        "views": "Repository views (14 days)",
-        "repos": "Repositories with contributions",
-    }
+    labels = [
+        ("stars", "Stars"),
+        ("forks", "Forks"),
+        ("contributions", "All-time contributions"),
+        ("repos", "Contributed repositories"),
+        ("lines_changed", "Lines of code changed"),
+        ("views", "Views over 14 days"),
+    ]
     rows = []
-    for i, (key, label) in enumerate(labels.items()):
-        y = 76 + i * 26
+    for i, (key, label) in enumerate(labels):
+        x, y = 20 + 200 * (i % 2), 89 + 57 * (i // 2)
         rows.append(
-            f'<text x="20" y="{y}">{label}</text>'
-            f'<text class="number" x="380" y="{y}">{totals[key]:,}</text>'
+            f'<text class="number" x="{x}" y="{y}">{totals[key]:,}</text>'
+            f'<text class="label" x="{x}" y="{y + 20}">{label}</text>'
         )
 
     bar, legend = [], []
@@ -126,8 +126,8 @@ def generate_activity(totals: dict, languages: list) -> None:
             f'fill="{color}" stroke="var(--paper)"/>'
         )
         start += width
-        x, y = 20 + 192 * (i % 2), 89 + 29 * (i // 2)
-        fit = ' textLength="107" lengthAdjust="spacingAndGlyphs"' if len(name) > 15 else ""
+        x, y = 20 + 192 * (i % 2), 89 + 32 * (i // 2)
+        fit = ' textLength="100" lengthAdjust="spacingAndGlyphs"' if len(name) > 15 else ""
         legend.append(
             f'<circle cx="{x + 4}" cy="{y - 5}" r="4" fill="{color}"/>'
             f'<text x="{x + 14}" y="{y}"{fit}>{escape(name)}</text>'
@@ -140,8 +140,8 @@ def generate_activity(totals: dict, languages: list) -> None:
     template = template.replace("{{ bar }}", "\n    ".join(bar))
     template = template.replace("{{ legend }}", "\n  ".join(legend))
     for suffix, width, height, offset in [
-        ("", 816, 226, "416 0"),
-        ("-stacked", 400, 468, "0 242"),
+        ("", 816, 242, "416 0"),
+        ("-stacked", 400, 500, "0 258"),
     ]:
         svg = template.replace("{{ size }}", f"{width} {height}")
         svg = svg.replace("{{ width }}", str(width)).replace("{{ height }}", str(height))
