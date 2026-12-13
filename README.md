@@ -1,16 +1,16 @@
 <div align="center">
 
-# Hi there, I'm Dango-F!
+# Hi there, I'm YukiDango!
 
 ### Master's Student in Computer Applied Technology
 
 **University of Chinese Academy of Sciences (UCAS) - School of Engineering Science (ES)**
 
-**Research Interests: Spatial Intelligence & Embodied Intelligence**
+**Research Interests: Embodied Intelligence & Physical Intelligence**
 
 <!-- 动态打字效果标题 -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2094F3&center=true&vCenter=true&width=435&lines=Hi+there,+I'm+Dango-F!;Focusing+on+Spatial+Intelligence;Exploring+Embodied+Intelligence" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2094F3&center=true&vCenter=true&width=435&lines=Hi+there,+I'm+YukiDango!;Exploring+Embodied+Intelligence;Exploring+Physical+Intelligence" alt="Typing SVG" />
 </a>
 <br/>
 
