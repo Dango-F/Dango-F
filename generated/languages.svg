@@ -117,7 +117,7 @@ li {
 
 <h2>Languages Used (By File Size)</h2>
 <div class="progress">
-<span style="background-color: #DA5B0B;width: 18.692%;" class="progress-item"></span><span style="background-color: #41b883;width: 14.943%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 14.616%;" class="progress-item"></span><span style="background-color: #3572A5;width: 10.811%;" class="progress-item"></span><span style="background-color: #b07219;width: 10.603%;" class="progress-item"></span><span style="background-color: #3178c6;width: 9.674%;" class="progress-item"></span><span style="background-color: #F05138;width: 8.800%;" class="progress-item"></span><span style="background-color: #663399;width: 3.075%;" class="progress-item"></span><span style="background-color: #c6538c;width: 2.470%;" class="progress-item"></span><span style="background-color: #1d365d;width: 2.367%;" class="progress-item"></span>
+<span style="background-color: #DA5B0B;width: 17.769%;" class="progress-item"></span><span style="background-color: #41b883;width: 15.437%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 14.879%;" class="progress-item"></span><span style="background-color: #3178c6;width: 10.696%;" class="progress-item"></span><span style="background-color: #3572A5;width: 10.286%;" class="progress-item"></span><span style="background-color: #b07219;width: 10.080%;" class="progress-item"></span><span style="background-color: #F05138;width: 8.885%;" class="progress-item"></span><span style="background-color: #663399;width: 2.924%;" class="progress-item"></span><span style="background-color: #c6538c;width: 2.368%;" class="progress-item"></span><span style="background-color: #1d365d;width: 2.251%;" class="progress-item"></span>
 </div>
 <ul>
 
@@ -126,7 +126,7 @@ li {
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Jupyter Notebook</span>
-<span class="percent">18.69%</span>
+<span class="percent">17.77%</span>
 </li>
 
 
@@ -135,7 +135,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Vue</span>
-<span class="percent">14.94%</span>
+<span class="percent">15.44%</span>
 </li>
 
 
@@ -144,34 +144,34 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">JavaScript</span>
-<span class="percent">14.62%</span>
+<span class="percent">14.88%</span>
 </li>
 
 
 <li style="animation-delay: 450ms;">
-<svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#3572A5;"
-viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
-fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
-<span class="lang">Python</span>
-<span class="percent">10.81%</span>
-</li>
-
-
-<li style="animation-delay: 600ms;">
-<svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#b07219;"
-viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
-fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
-<span class="lang">Java</span>
-<span class="percent">10.60%</span>
-</li>
-
-
-<li style="animation-delay: 750ms;">
 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#3178c6;"
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">TypeScript</span>
-<span class="percent">9.67%</span>
+<span class="percent">10.70%</span>
+</li>
+
+
+<li style="animation-delay: 600ms;">
+<svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#3572A5;"
+viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
+fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
+<span class="lang">Python</span>
+<span class="percent">10.29%</span>
+</li>
+
+
+<li style="animation-delay: 750ms;">
+<svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#b07219;"
+viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
+fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
+<span class="lang">Java</span>
+<span class="percent">10.08%</span>
 </li>
 
 
@@ -180,7 +180,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Swift</span>
-<span class="percent">8.80%</span>
+<span class="percent">8.89%</span>
 </li>
 
 
@@ -189,7 +189,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">CSS</span>
-<span class="percent">3.07%</span>
+<span class="percent">2.92%</span>
 </li>
 
 
@@ -198,7 +198,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">SCSS</span>
-<span class="percent">2.47%</span>
+<span class="percent">2.37%</span>
 </li>
 
 
@@ -207,7 +207,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Less</span>
-<span class="percent">2.37%</span>
+<span class="percent">2.25%</span>
 </li>
 
 
