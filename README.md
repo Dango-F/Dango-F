@@ -1,9 +1,11 @@
 <img src="./assets/research.svg?v=3" width="100%" alt="YukiDango · Embodied Intelligence · Physical Intelligence — a mechanical dog in a red scarf follows a bouncing ball" />
 
-<picture>
-  <source media="(max-width: 959px)" srcset="./assets/intro-narrow.svg">
-  <img width="100%" src="./assets/intro.svg" alt="I’m YukiDango, a master’s student at the University of Chinese Academy of Sciences (UCAS). I study Computer Applied Technology in the School of Engineering Science, where I focus on embodied intelligence and physical intelligence.">
-</picture>
+<p>
+  <picture>
+    <source media="(max-width: 959px)" srcset="./assets/intro-narrow.svg">
+    <img width="100%" src="./assets/intro.svg" alt="I’m YukiDango, a master’s student at the University of Chinese Academy of Sciences (UCAS). I study Computer Applied Technology in the School of Engineering Science, where I focus on embodied intelligence and physical intelligence.">
+  </picture>
+</p>
 
 <picture>
   <source media="(max-width: 959px)" srcset="https://raw.githubusercontent.com/Dango-F/Dango-F/refs/heads/main/generated/activity-stacked.svg">
