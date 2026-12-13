@@ -1,21 +1,13 @@
-<img src="./assets/research.svg" width="100%" alt="YukiDango — Embodied Intelligence and Physical Intelligence at UCAS" />
+<img src="./assets/research.svg" width="100%" alt="YukiDango · Embodied Intelligence 具身智能 · Physical Intelligence 物理智能 — a mechanical dog in a red scarf follows a bouncing ball" />
 
-I’m **YukiDango**, a master’s student in Computer Applied Technology at the School of Engineering Science, **University of Chinese Academy of Sciences (UCAS)**.
+I’m **YukiDango**, a master’s student in Computer Applied Technology at the School of Engineering Science, **University of Chinese Academy of Sciences** (UCAS).
 
-### Research interests
-
-**Embodied Intelligence · 具身智能**<br>
-How can a robot combine vision and touch to adjust its next move during a grasp?
-
-**Physical Intelligence · 物理智能**<br>
-How can a robot learn to grip a wet glass firmly and a paper cup gently?
-
-**Tools** &nbsp; `Python` &nbsp; `PyTorch` &nbsp; `C++` &nbsp; `Vue.js`
-
----
+I study **embodied intelligence** and **physical intelligence**.
 
 <details>
-<summary><strong>GitHub statistics &amp; languages</strong></summary>
+<summary>Tools &amp; GitHub activity</summary>
+
+`Python` · `PyTorch` · `C++` · `Vue.js`
 
 <p align="center">
   <picture>
@@ -30,10 +22,10 @@ How can a robot learn to grip a wet glass firmly and a paper cup gently?
   </picture>
 </p>
 
-</details>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dango-F/Dango-F/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dango-F/Dango-F/output/github-contribution-grid-snake.svg">
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Dango-F/Dango-F/output/github-contribution-grid-snake.svg">
 </picture>
+
+</details>
