@@ -23,7 +23,7 @@
 <text class="number" x="20" y="146">289</text><text class="label" x="20" y="166">All-time contributions</text>
 <text class="number" x="220" y="146">24</text><text class="label" x="220" y="166">Contributed repositories</text>
 <text class="number" x="20" y="203">421,043</text><text class="label" x="20" y="223">Lines of code changed</text>
-<text class="number" x="220" y="203">50</text><text class="label" x="220" y="223">Views over 14 days</text>
+<text class="number" x="220" y="203">48</text><text class="label" x="220" y="223">Views over 14 days</text>
 <g transform="translate(0 258)">
   <use href="#panel"/>
   <path class="icon" d="m26 23-6 6 6 6m10-12 6 6-6 6m-3-15-5 18"/>
@@ -32,24 +32,24 @@
   <clipPath id="bar"><rect x="20" y="52" width="360" height="6" rx="3"/></clipPath>
   <g clip-path="url(#bar)">
     <rect x="20" y="52" width="360" height="6" fill="var(--line)"/>
-    <rect x="20.00" width="63.97" y="52" height="8" fill="#DA5B0B" stroke="var(--paper)"/>
-    <rect x="83.97" width="55.57" y="52" height="8" fill="#41b883" stroke="var(--paper)"/>
-    <rect x="139.54" width="53.56" y="52" height="8" fill="#f1e05a" stroke="var(--paper)"/>
-    <rect x="193.11" width="38.50" y="52" height="8" fill="#3178c6" stroke="var(--paper)"/>
-    <rect x="231.61" width="37.03" y="52" height="8" fill="#3572A5" stroke="var(--paper)"/>
-    <rect x="268.64" width="36.29" y="52" height="8" fill="#b07219" stroke="var(--paper)"/>
-    <rect x="304.93" width="31.99" y="52" height="8" fill="#F05138" stroke="var(--paper)"/>
-    <rect x="336.91" width="10.53" y="52" height="8" fill="#663399" stroke="var(--paper)"/>
-    <rect x="347.44" width="8.52" y="52" height="8" fill="#c6538c" stroke="var(--paper)"/>
-    <rect x="355.96" width="8.10" y="52" height="8" fill="#1d365d" stroke="var(--paper)"/>
+    <rect x="20.00" width="63.95" y="52" height="8" fill="#DA5B0B" stroke="var(--paper)"/>
+    <rect x="83.95" width="55.55" y="52" height="8" fill="#41b883" stroke="var(--paper)"/>
+    <rect x="139.50" width="53.55" y="52" height="8" fill="#f1e05a" stroke="var(--paper)"/>
+    <rect x="193.05" width="38.49" y="52" height="8" fill="#3178c6" stroke="var(--paper)"/>
+    <rect x="231.54" width="37.14" y="52" height="8" fill="#3572A5" stroke="var(--paper)"/>
+    <rect x="268.68" width="36.27" y="52" height="8" fill="#b07219" stroke="var(--paper)"/>
+    <rect x="304.95" width="31.98" y="52" height="8" fill="#F05138" stroke="var(--paper)"/>
+    <rect x="336.93" width="10.52" y="52" height="8" fill="#663399" stroke="var(--paper)"/>
+    <rect x="347.45" width="8.52" y="52" height="8" fill="#c6538c" stroke="var(--paper)"/>
+    <rect x="355.97" width="8.10" y="52" height="8" fill="#1d365d" stroke="var(--paper)"/>
   </g>
-  <circle cx="24" cy="84" r="4" fill="#DA5B0B"/><text x="34" y="89" textLength="100" lengthAdjust="spacingAndGlyphs">Jupyter Notebook</text><text class="percent" x="188" y="89">17.77%</text>
-  <circle cx="216" cy="84" r="4" fill="#41b883"/><text x="226" y="89">Vue</text><text class="percent" x="380" y="89">15.44%</text>
-  <circle cx="24" cy="116" r="4" fill="#f1e05a"/><text x="34" y="121">JavaScript</text><text class="percent" x="188" y="121">14.88%</text>
-  <circle cx="216" cy="116" r="4" fill="#3178c6"/><text x="226" y="121">TypeScript</text><text class="percent" x="380" y="121">10.70%</text>
-  <circle cx="24" cy="148" r="4" fill="#3572A5"/><text x="34" y="153">Python</text><text class="percent" x="188" y="153">10.29%</text>
+  <circle cx="24" cy="84" r="4" fill="#DA5B0B"/><text x="34" y="89" textLength="100" lengthAdjust="spacingAndGlyphs">Jupyter Notebook</text><text class="percent" x="188" y="89">17.76%</text>
+  <circle cx="216" cy="84" r="4" fill="#41b883"/><text x="226" y="89">Vue</text><text class="percent" x="380" y="89">15.43%</text>
+  <circle cx="24" cy="116" r="4" fill="#f1e05a"/><text x="34" y="121">JavaScript</text><text class="percent" x="188" y="121">14.87%</text>
+  <circle cx="216" cy="116" r="4" fill="#3178c6"/><text x="226" y="121">TypeScript</text><text class="percent" x="380" y="121">10.69%</text>
+  <circle cx="24" cy="148" r="4" fill="#3572A5"/><text x="34" y="153">Python</text><text class="percent" x="188" y="153">10.32%</text>
   <circle cx="216" cy="148" r="4" fill="#b07219"/><text x="226" y="153">Java</text><text class="percent" x="380" y="153">10.08%</text>
-  <circle cx="24" cy="180" r="4" fill="#F05138"/><text x="34" y="185">Swift</text><text class="percent" x="188" y="185">8.89%</text>
+  <circle cx="24" cy="180" r="4" fill="#F05138"/><text x="34" y="185">Swift</text><text class="percent" x="188" y="185">8.88%</text>
   <circle cx="216" cy="180" r="4" fill="#663399"/><text x="226" y="185">CSS</text><text class="percent" x="380" y="185">2.92%</text>
   <circle cx="24" cy="212" r="4" fill="#c6538c"/><text x="34" y="217">SCSS</text><text class="percent" x="188" y="217">2.37%</text>
   <circle cx="216" cy="212" r="4" fill="#1d365d"/><text x="226" y="217">Less</text><text class="percent" x="380" y="217">2.25%</text>
