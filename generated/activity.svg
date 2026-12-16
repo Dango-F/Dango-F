@@ -23,7 +23,7 @@
 <text class="number" x="20" y="146">289</text><text class="label" x="20" y="166">All-time contributions</text>
 <text class="number" x="220" y="146">24</text><text class="label" x="220" y="166">Contributed repositories</text>
 <text class="number" x="20" y="203">421,043</text><text class="label" x="20" y="223">Lines of code changed</text>
-<text class="number" x="220" y="203">48</text><text class="label" x="220" y="223">Views over 14 days</text>
+<text class="number" x="220" y="203">46</text><text class="label" x="220" y="223">Views over 14 days</text>
 <g transform="translate(416 0)">
   <use href="#panel"/>
   <path class="icon" d="m26 23-6 6 6 6m10-12 6 6-6 6m-3-15-5 18"/>
