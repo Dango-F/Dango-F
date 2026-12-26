@@ -18,12 +18,12 @@
 <path class="icon" d="M20 30h4l4-11 5 19 4-12 2 4h3"/>
 <text class="title" x="51" y="35">GitHub activity</text>
 <path d="M20 52H380M200 71V220" stroke="var(--line)"/>
-<text class="number" x="20" y="89">46</text><text class="label" x="20" y="109">Stars</text>
+<text class="number" x="20" y="89">47</text><text class="label" x="20" y="109">Stars</text>
 <text class="number" x="220" y="89">3</text><text class="label" x="220" y="109">Forks</text>
 <text class="number" x="20" y="146">297</text><text class="label" x="20" y="166">All-time contributions</text>
 <text class="number" x="220" y="146">25</text><text class="label" x="220" y="166">Contributed repositories</text>
 <text class="number" x="20" y="203">439,054</text><text class="label" x="20" y="223">Lines of code changed</text>
-<text class="number" x="220" y="203">80</text><text class="label" x="220" y="223">Views over 14 days</text>
+<text class="number" x="220" y="203">78</text><text class="label" x="220" y="223">Views over 14 days</text>
 <g transform="translate(0 258)">
   <use href="#panel"/>
   <path class="icon" d="m26 23-6 6 6 6m10-12 6 6-6 6m-3-15-5 18"/>
